@@ -1,0 +1,215 @@
+local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()      local MainWindow = Rayfield:CreateWindow({
+   Name = "ErsGUI",
+   Icon = 0, -- Icon in Topbar. Can use Lucide Icons (string) or Roblox Image (number). 0 to use no icon (default).
+   LoadingTitle = "Loading...",
+   LoadingSubtitle = "by Ershav_2",
+   ShowText = "ErsGUI", -- for mobile users to unhide rayfield, change if you'd like
+   Theme = "AmberGlow", -- Check https://docs.sirius.menu/rayfield/configuration/themes
+
+   ToggleUIKeybind = "K", -- The keybind to toggle the UI visibility (string like "K" or Enum.KeyCode)
+
+   DisableRayfieldPrompts = false,
+   DisableBuildWarnings = false, -- Prevents Rayfield from warning when the script has a version mismatch with the interface
+
+   ConfigurationSaving = {
+      Enabled = true,
+      FolderName = nil, -- Create a custom folder for your hub/game
+      FileName = "Big Hub"
+   },
+
+   Discord = {
+      Enabled = false, -- Prompt the user to join your Discord server if their executor supports it
+      Invite = "noinvitelink", -- The Discord invite code, do not include discord.gg/. E.g. discord.gg/ ABCD would be ABCD
+      RememberJoins = true -- Set this to false to make them join the discord every time they load it up
+   },
+
+   KeySystem = true, -- Set this to true to use our key system
+   KeySettings = {
+      Title = "Untitled",
+      Subtitle = "Key System",
+      Note = "No method of obtaining the key is provided", -- Use this to tell the user how to get a key
+      FileName = "Key", -- It is recommended to use something unique as other scripts using Rayfield may overwrite your key file
+      SaveKey = true, -- The user's key will be saved, but if you change the key, they will be unable to use your script
+      GrabKeyFromSite = false, -- If this is true, set Key below to the RAW site you would like Rayfield to get the key from
+      Key = {"26.09.2013"} -- List of keys that will be accepted by the system, can be RAW file links (pastebin, github etc) or simple strings ("hello","key22")
+   }
+})         local MainTab = MainWindow:CreateTab("Main", "rewind")        local Button = MainTab:CreateButton({
+   Name = "Fly",
+   Callback = function(v)
+  v = loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-fly-v3-44404"))()
+   end,
+})                       local Input = MainTab:CreateInput({
+   Name = "Speed",
+   CurrentValue = "",
+   PlaceholderText = "number",
+   RemoveTextAfterFocusLost = false,
+   Flag = "Input1",
+   Callback = function(v)
+   game.Players.LocalPlayer.Character.Humanoid.WalkSpeed = v
+   end,
+})             local Input = MainTab:CreateInput({
+   Name = "Jumppower",
+   CurrentValue = "",
+   PlaceholderText = "number",
+   RemoveTextAfterFocusLost = false,
+   Flag = "Input1",
+   Callback = function(v)
+  game.Players.LocalPlayer.Character.Humanoid.JumpPower = v
+   end,
+})                            local Button = MainTab:CreateButton({
+   Name = "float",
+   Callback = function(v)
+  v = 
+loadstring(game:HttpGet("https://pastefy.app/Qc1ZIUwO/raw", true))()
+   end,
+})               local Button = MainTab:CreateButton({
+   Name = "Goto",
+   Callback = function(v)
+  v = loadstring(game:HttpGet("https://pastebin.com/raw/LHeqRBEv", true))()
+
+
+   end,
+})                 local Button = MainTab:CreateButton({
+   Name = "InfJump",
+   Callback = function(v)
+  v = game:GetService("UserInputService").JumpRequest:Connect(function() game.Players.LocalPlayer.Character:FindFirstChildOfClass("Humanoid"):ChangeState(Enum.HumanoidStateType.Jumping) end)
+
+   end,
+})               local Button = MainTab:CreateButton({
+   Name = "Fling GUI",
+   Callback = function(v)
+  v = loadstring(game:HttpGet("https://pastebin.com/raw/Mkt6djAP"))()
+   end,
+})
+  local Button = MainTab:CreateButton({
+   Name = "Players inventory viewer",
+   Callback = function(v)
+  v = loadstring(game:HttpGet("https://pastebin.com/raw/gQNchhrC"))()
+   end,
+}) 
+           
+local MainTab = MainWindow:CreateTab("Scripts", 4483362458) -- Title, Image 
+
+      local Button = MainTab:CreateButton({
+   Name = "Invisible",
+   Callback = function(v)
+  v = loadstring(game:HttpGet("https://pastebin.com/raw/vP6CrQJj"))()
+   end,
+}) 
+local Button = MainTab:CreateButton({
+   Name = "F3x",
+   Callback = function(v)
+  v = loadstring(game:GetObjects("rbxassetid://6695644299")[1].Source)()
+   end,
+})   
+  local Button = MainTab:CreateButton({
+   Name = "Parts ring",
+   Callback = function(v)
+  v = loadstring(game:HttpGet("https://pastebin.com/raw/aZjaAr6F"))()
+   end,
+}) 
+local Button = MainTab:CreateButton({
+   Name = "black hole",
+   Callback = function(v)
+  v = loadstring(game:HttpGet("https://raw.githubusercontent.com/Bac0nHck/Scripts/main/BringFlingPlayers"))()
+   end,
+}) 
+local Button = MainTab:CreateButton({
+   Name = "R6 animation",
+   Callback = function(v)
+  v = loadstring(game:HttpGet("https://github.com/Sinister-Scripts/Roblox-Exploits/raw/refs/heads/main/FE-Animation-GUI-R6"))()
+   end,
+}) 
+local Button = MainTab:CreateButton({
+   Name = "Touch fling",
+   Callback = function(v)
+  v = loadstring(game:HttpGet("https://protected-roblox-scripts.onrender.com/8ee83eef4134441cf3fd88e380e03b13"))()
+
+   end,
+}) 
+local Button = MainTab:CreateButton({
+   Name = "Invincible/superman fly",
+   Callback = function(v)
+  v = loadstring(game:HttpGet("https://raw.githubusercontent.com/396abc/Script/refs/heads/main/MobileFly.lua"))()
+   end,
+}) 
+local Button = MainTab:CreateButton({
+   Name = "Zombie R15",
+   Callback = function(v)
+  v = loadstring(game:HttpGet(('https://pastefy.app/n42Ougzx/raw'),true))()
+   end,
+})
+ local Button = MainTab:CreateButton({
+   Name = "Free private server",
+   Callback = function(v)
+  v = loadstring(game:HttpGet("https://gist.githubusercontent.com/Tesker-103/ed48b3ae8120b0c040584b661cbda063/raw/210408b3f107dc740a4c9b832bfa647f92aa25d1/FreePrivateServerGUI"))()
+   end,
+}) 
+local Button = MainTab:CreateButton({
+   Name = "Fling Animations (R6)",
+   Callback = function(v)
+  v = loadstring(game:HttpGet("https://raw.githubusercontent.com/alifSTARZ/HERMAN-KONTOL-ANIMATION/refs/heads/main/Animation%20script%20by%20xploit%20force"))()
+   end,
+}) 
+
+local MainTab = MainWindow:CreateTab("Games", 4483362458) -- Title, Image
+
+local Button = MainTab:CreateButton({
+   Name = "Natural disaster survival",
+   Callback = function(v)
+  v = loadstring(game:HttpGet('https://raw.githubusercontent.com/ySixxNz/Natural-Desastre/Six-Hub/NaturalDisaster'))()
+   end,
+}) 
+
+
+
+local Button = MainTab:CreateButton({
+   Name = "Murder mystery",
+   Callback = function(v)
+  v = loadstring(game:HttpGet("https://raw.githubusercontent.com/DiosDi/VexonHub/refs/heads/main/VexonHub"))() 
+   end,
+}) 
+
+
+
+local Button = MainTab:CreateButton({
+   Name = "Prison life",
+   Callback = function(v)
+  v = loadstring(game:HttpGet("https://raw.githubusercontent.com/GearV4isBack/25Bullets/refs/heads/main/25bullets.lua"))(); 
+   end,
+}) 
+   
+local Button = MainTab:CreateButton({
+   Name = "Barry's Prison",
+   Callback = function(v)
+  v = loadstring(game:HttpGet("https://pastebin.com/raw/zWX1TPEh"))() 
+   end,
+}) 
+
+local Button = MainTab:CreateButton({
+   Name = "Blox fruit",
+   Callback = function(v)
+  v = loadstring(game:HttpGet("https://raw.githubusercontent.com/REDzHUB/BloxFruits/main/redz9999"))()
+   end,
+}) 
+
+local Button = MainTab:CreateButton({
+   Name = "Steal a brainrot",
+   Callback = function(v)
+  v = loadstring(game:HttpGet("https://raw.githubusercontent.com/tienkhanh1/spicy/main/Chilli.lua"))()
+   end,
+}) 
+
+local Button = MainTab:CreateButton({
+   Name = "Build a boat for treasure",
+   Callback = function(v)
+  v = loadstring(game:HttpGet("https://raw.githubusercontent.com/PawsThePaw/Plutonium.AA/main/Plutonium.Loader.lua", true))() 
+   end,
+}) 
+
+local Button = MainTab:CreateButton({
+   Name = "Slap battles",
+   Callback = function(v)
+  v = loadstring(game:HttpGet("https://raw.githubusercontent.com/Giangplay/Slap_Battles/main/Slap_Battles.lua"))()
+   end,
+}) 
